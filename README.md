@@ -1,6 +1,6 @@
 ## Resume QA with Category Filtering, Pinecone, and OpenAI
 
-> A concise description of the project, outlining its purpose, the problem it addresses, and the value it provides to users.
+> AI-powered resume retrieval and question-answering system that enables recruiters to efficiently search and analyze candidate profiles using natural language queries. It combines semantic search with metadata filtering to identify the most relevant resumes from a large dataset. Powered by OpenAI embeddings, Pinecone vector search, and LLMs, the system delivers accurate candidate recommendations along with concise, context-aware responses. An interactive Streamlit interface provides complete transparency into the retrieval pipeline and search process. The project demonstrates the practical application of Retrieval-Augmented Generation (RAG) for intelligent talent acquisition and recruitment workflows.
 
 ---
 
